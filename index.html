@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Fia 🤍</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Floating Hearts Container -->
+    <div id="hearts-container"></div>
+
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h1 class="reveal-text">Hai Fia 🤍</h1>
+            <p class="reveal-text delay-1">Aku bikin website kecil ini… cuma untuk kamu.</p>
+            <button id="cta-button" class="btn-primary reveal-text delay-2">Klik pelan-pelan ya 💌</button>
+        </div>
+    </section>
+
+    <!-- Section 2: Reasons -->
+    <section id="reasons" class="reasons-section">
+        <div class="container">
+            <h2 class="section-title reveal-up">Kenapa Kamu Spesial?</h2>
+            <div class="cards-grid">
+                <div class="card reveal-up">
+                    <i data-lucide="sparkles" class="card-icon"></i>
+                    <p>Kamu selalu bikin hari biasa jadi terasa istimewa.</p>
+                </div>
+                <div class="card reveal-up">
+                    <i data-lucide="smile" class="card-icon"></i>
+                    <p>Senyummu itu… bahaya 😌</p>
+                </div>
+                <div class="card reveal-up">
+                    <i data-lucide="coffee" class="card-icon"></i>
+                    <p>Ngobrol sama kamu rasanya selalu kurang lama.</p>
+                </div>
+                <div class="card reveal-up">
+                    <i data-lucide="heart" class="card-icon"></i>
+                    <p>Aku nyaman jadi diri sendiri saat sama kamu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Story -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <h2 class="section-title reveal-up">Sedikit Cerita…</h2>
+            <div class="story-box">
+                <p id="typewriter" class="story-text"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Confession -->
+    <section id="confession" class="confession-section">
+        <div class="container">
+            <h2 class="reveal-up">Jadi… aku mau jujur.</h2>
+            <div class="confession-content reveal-up">
+                <p>Aku suka kamu, Fia.</p>
+                <p>Aku ingin kenal kamu lebih dekat.</p>
+                <p>Mau nggak kamu jadi orang spesial di hidup aku?</p>
+            </div>
+            
+            <div class="choice-buttons reveal-up">
+                <button id="btn-yes" class="btn-choice btn-yes">Iya 💖</button>
+                <button id="btn-wait" class="btn-choice btn-wait">Aku butuh waktu 🥺</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Popups -->
+    <div id="popup-overlay" class="popup-overlay">
+        <div class="popup-content">
+            <p id="popup-message"></p>
+            <button id="close-popup" class="btn-primary">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Dibuat dengan perasaan tulus oleh seseorang yang berharap kamu tersenyum hari ini.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
